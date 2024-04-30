@@ -27,7 +27,7 @@ Serialized:
 - `string faction` name of the faction
 - `bool isInteractable` if the player can open a dialog or menu with the Unit
 
-Unit Manager:
+Unit Manager (High Level):
 - `(Unit, int) leaderState` the leader Units script and leading level
 - `int currentTask` what task the Unit is currently preforming
 - `List<Unit> ignore` list of Units to ignore
