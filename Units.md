@@ -26,6 +26,7 @@ Serialized:
 - `string title` names are separated by commas and go "Last, First, Middle"
 - `string faction` name of the faction
 - `bool isInteractable` if the player can open a dialog or menu with the Unit
+- `Sprite sprite` sprite of the Unit
 
 Unit Manager (High Level):
 - `(Unit, int) leaderState` the leader Units script and leading level
