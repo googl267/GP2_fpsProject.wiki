@@ -20,6 +20,22 @@ If a unit needs behaviors that cannot come from a high or low level tree, they a
 Unit Factions help decide how units interact with each other. Factions can have either a positive, neutral, or negative relation to another.
 
 
+## Unit Script
+#### Variables
+Serialized:
+- `string title` names are separated by commas and go "Last, First, Middle"
+- `string faction` name of the faction
+- `bool isInteractable` if the player can open a dialog or menu with the Unit
+
+Unit Manager:
+- `(Unit, int) leaderState` the leader Units script and leading level
+- `int currentTask` what task the Unit is currently preforming
+- `List<Unit> ignore` list of Units to ignore
+- `bool ignoreAll` if the Unit should ignore all
+- `GameObject find` what gameobject the Unit should path twords
+- `bool stealth` if the unit should stay in sneak/crouch mode while preforming tasks
+
+
 ## Unit Managers
 While units function independent of the UN(Unit Manager) they cannot delegate actions (ie: having a unit provide covering fire for an attacking unit). The UN is responsible for tracking and controlling these relations.
 
@@ -32,7 +48,8 @@ To make sure groups of units dynamically act together the UN will only allow a c
 - moving
 
 #### Signals
-Signals force a units behavior tree force or block a certain branch. Signals like find will force the unit to find, even if that object is out of view distance
-- ignore `<Unit>`
+Signals force a units behavior tree force or block a certain branch. Signals like find will force the unit to find, even if that object is out of view distance. Unlike tasks multiple signals can be active at once
+- ignore unit `<Unit>`
 - ignore all
-- find `<GameObject> <track> <focusLevel>` 
+- find `<GameObject> <track> <focusLevel>`
+- stealth
