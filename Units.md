@@ -42,11 +42,11 @@ While units function independent of the UN(Unit Manager) they cannot delegate ac
 
 #### Tasks
 To make sure groups of units dynamically act together the UN will only allow a certain number of units to do certain tasks:
-- melee
-- firing
-- accurate firing
-- taking cover
-- moving
+- Melee : 1
+- Fire : 2
+- Cover Fire : 3
+- Move : 4
+- Take Cover : 5
 
 #### Signals
 Signals force a units behavior tree force or block a certain branch. Signals like find will force the unit to find, even if that object is out of view distance. Unlike tasks multiple signals can be active at once
