@@ -23,7 +23,22 @@ The var keyword may be used in the following contexts:
 - In a [foreach](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements#the-foreach-statement) initialization statement: `foreach (var item in list) {...}`
 
 ### Naming conventions
+#### Variables
+- Camel Case (variableName)
+- getter-setters should use Pascal Case (VaraibleName)
+- booleans should start with "is", "can", or "should"
+- keycodes should start with "key"
+- vector3s should start with "center", "position", or "direction"
 
+#### Functions
+- Pascal Case (FunctionName)
+- Functions that return a value should start with "Get"
+- Functions that take an input should start with "Set"
+- Functions that change global variables should start with "Apply"
+- Functions that have conditions should start with "Handle"
+
+#### Constants
+- Upper Snake Case (CONSTAINT_NAME)
 
 ### Key points
 #### String
